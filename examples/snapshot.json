@@ -1,0 +1,5 @@
+{
+  "sshd_config": "PermitRootLogin yes\nPasswordAuthentication yes\n",
+  "sysctl": "net.ipv4.ip_forward = 1\n",
+  "passwd": "root:x:0:0:root:/root:/bin/bash\nbackup-root:x:0:0:backup:/root:/bin/bash\n"
+}
