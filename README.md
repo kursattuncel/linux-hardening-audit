@@ -19,6 +19,7 @@ Entry and mid-level security roles often expect practical host-hardening knowled
 ## Quickstart
 
 ```bash
+python -m pip install -e .
 python -m unittest discover -s tests
 python -m linux_hardening_audit examples/snapshot.json
 ```
